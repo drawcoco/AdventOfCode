@@ -33,12 +33,8 @@ namespace aoc._2026
 
     public static class d3
     {
-        public static async Task exec()
+        public static async Task exec(string secret)
         {
-            #region secret
-            string secret = "";
-            #endregion secret
-
             var cookies = new CookieContainer();
             cookies.Add(
                 new Uri("https://adventofcode.com"),
