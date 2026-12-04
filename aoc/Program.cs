@@ -9,15 +9,8 @@ class Program
             .AddJsonFile("appsettings.Development.json", optional: true)
             .Build();
 
-        Console.WriteLine("Current directory: " + Directory.GetCurrentDirectory());
-
-        Console.WriteLine("File exists: " +
-            File.Exists("appsettings.Development.json"));
-
-        Console.WriteLine("Cookie: " + config["API:SessionCookie"]);
-
         string sessionCookie = config["API:SessionCookie"];
 
-        await d3.exec(sessionCookie);
+        await d1.exec(sessionCookie);
     }
 }
