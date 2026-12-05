@@ -11,6 +11,6 @@ class Program
 
         string sessionCookie = config["API:SessionCookie"];
 
-        await d4.exec(sessionCookie);
+        await d5.exec(sessionCookie);
     }
 }
